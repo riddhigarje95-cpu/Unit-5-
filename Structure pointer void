@@ -1,0 +1,47 @@
+Unit 5)
+
+1) structure 
+#include <stdio.h>
+struct Person
+{
+char name[20];
+int age;
+};
+int main()
+{
+struct Person p = { "John", 30 };
+struct Person *ptr = &p;
+printf("Name: %s, Age: %d\n", ptr->name, ptr->age);
+return 0;
+}
+Output:
+Name: John, Age: 30
+
+
+Unit 5)
+2)Pointer
+#include <stdio.h>
+int main()
+{
+int *ptr = NULL;
+if (ptr == NULL)
+{
+printf("Pointer is null and not pointing to any memory.\n");
+}
+return 0;
+}
+Output:
+Pointer is null and not pointing to any memory.
+
+Unit 5)
+3) Void 
+#include <stdio.h>
+int main()
+{
+int x = 25;
+void *ptr = &x;
+printf("Value using void pointer: %d\n", *(int *)ptr);
+return 0;
+}
+Output:
+Value using void pointer: 25
